@@ -2026,3 +2026,18 @@ body.quote-in-view .sticky-quote {
   color: #ffffff;
   text-decoration: underline;
 }
+
+/* ===== FOOTER WEBSITE LINK ===== */
+.site-footer .footer-website,
+.site-footer .footer-website:visited,
+.site-footer .footer-website:hover,
+.site-footer .footer-website:focus,
+.site-footer .footer-website:active {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.site-footer .footer-website:hover {
+    color: #ffffff;
+}
