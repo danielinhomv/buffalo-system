@@ -11,7 +11,7 @@
     /* ---------- CONFIGURACIÓN ---------- */
     var CONFIG = {
       phone: '59162786728',                // WhatsApp (código de país + número, sin + ni espacios)
-      brand: 'Tu Negocio Digital Bolivia',
+      brand: 'Buffalo System',
       currency: 'Bs',
       round: 50                            // redondeo del rango (Bs)
     };
